@@ -1,0 +1,20 @@
+# Vivado generated artifacts
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.vcd
+*.dcp
+*.runs/
+*.cache/
+*.hw/
+*.sim/
+*.ip_user_files/
+*.gen/
+.Xil/
+xsim.dir/
+xsim.covdb/
+xsim.codeCov/
+dfx_runtime.txt
+_tmp_*
